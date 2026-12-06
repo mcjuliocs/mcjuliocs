@@ -1,16 +1,18 @@
-## Hi there 👋
+### 👋 ¡Hola! Soy Julio (`@mcjuliocs`)
 
-<!--
-**mcjuliocs/mcjuliocs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador multidisciplinario enfocado en transformar ideas complejas en herramientas digitales funcionales. Me apasiona explorar distintas áreas de la tecnología: desde el análisis de datos y sistemas automotrices hasta la ciberseguridad, la automatización CAD y el desarrollo de videojuegos.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Proyectos en vivo
+
+* 🚗 **[ECU Studio 3D (`ecu-analyzer`)](https://github.com):** Analizador y calibrador binario de mapas de inyección automotriz en 3D con recálculo de Checksum.
+* 🌿 **[un Respiro (`Evaluador-negocios`)](https://github.com):** Aplicación web para diagnosticar la salud financiera de emprendimientos y microempresas en 3 minutos.
+
+---
+
+### 🛠️ Próximamente en el laboratorio
+
+* 📐 **Monitor de Normas y Lector CAD (`.dxf`):** Herramienta automatizada para validar planos de construcción frente a normativas vigentes.
+* 🛡️ **Puerta de Granero:** Entorno web experimental dedicado a pruebas simultáneas de seguridad ofensiva y defensiva.
+* ⚡ **Proyecto Partícula:** Mini videojuego en desarrollo sobre evolución entre distintos tipos de energía.
