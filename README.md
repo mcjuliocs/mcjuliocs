@@ -8,7 +8,7 @@ Desarrollador multidisciplinario enfocado en transformar ideas complejas en herr
 
 * 🚗 **[ECU Studio 3D (`ecu-analyzer`)](https://ecu-analyzer-gewtjmnp2xysmqttkcljer.streamlit.app/):** Analizador y calibrador binario de mapas de inyección automotriz en 3D con recálculo de Checksum.
 * 🌿 **[un Respiro (`Evaluador-negocios`)](https://evaluador-negocios.onrender.com):** Aplicación web para diagnosticar la salud financiera de emprendimientos y microempresas en 3 minutos.
-* 📐 **Monitor de Normas y Lector CAD (`.dxf`):** Herramienta automatizada para validar planos de construcción frente a normativas vigentes.
+* 📐 **[Monitor de Normas y Lector CAD (`PlanoCheck`)](https://monitor-normas.onrender.com):** Herramienta automatizada para validar planos de construcción frente a normativas vigentes.
 
 ---
 
